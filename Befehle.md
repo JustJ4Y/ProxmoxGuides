@@ -36,6 +36,7 @@ Ein paar Befehle von den Linuxbasics bis zu Proxmox und Docker
 | -------------- |-----------------------------------------------------------|
 | chmod          | Berechtigungen ändern (+rwx oder durch Oktalzahl,zB. 755) |
 | chown          | Datei anderem Nutzer oder Gruppe zuweisen                 |
+| chsh           | Shell ändern ( -s /bin/bash)                              |
 | useradd        | User erstellen (-m für Home, -s /bin/bash für die Shell)  |
 | passwd         | Passwort ändern                                           |
 | userdel        | Benutzer löschen (am besten alles mit -r)                 |
@@ -61,7 +62,8 @@ Ein paar Befehle von den Linuxbasics bis zu Proxmox und Docker
 | -------------- |-----------------------------------------------------------|
 | /home          | Persönliche Nutzerverzeichnisse                           |
 | /var/log       | Logdateien                                                |
-| /etc           | Konfigurationsdatein (shadow, network, netplan, ssh)      |
+| /etc           | Konfigurationsdatein (shadow, network, netplan)           |
+| /etc/ssh       | SSH Konfiguration in sshd_config                          |
 | /mnt           | Einhängepunkt für Laufwerke und Wecheselmedien            |
 | /etc/pve/lxc   | Konfigurationsdatein der LXC-Container                    |
 
